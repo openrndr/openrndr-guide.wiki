@@ -15,6 +15,7 @@ These are the plans for improving the guide
   - sets
 - nullability
 - classes, data class
+- destructuring
 - functions, extension functions, lambda, inline, op. overloading
 
 See 
