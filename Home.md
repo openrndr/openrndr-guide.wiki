@@ -16,4 +16,6 @@ These are the plans for improving the guide
 - nullability
 - functions, extension functions, lambda, inline, op. overloading
 
-See https://kotlinlang.org/docs/home.html
+See 
+- https://kotlinlang.org/docs/home.html
+- https://play.kotlinlang.org/
