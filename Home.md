@@ -14,6 +14,7 @@ These are the plans for improving the guide
   - maps
   - sets
 - nullability
+- classes, data class
 - functions, extension functions, lambda, inline, op. overloading
 
 See 
