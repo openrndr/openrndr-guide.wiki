@@ -4,8 +4,8 @@ These are the plans for improving the guide
 
 - What is it? 
 - What does it do?
-- Why is needed? 
-- What would be an alternative?
+- Why is it needed? 
+- Are there alternatives?
 - When using OPENRNDR, how much do I need to know about Gradle?
 
 # Kotlin basics
