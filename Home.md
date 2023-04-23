@@ -1,5 +1,13 @@
 These are the plans for improving the guide
 
+# Gradle
+
+- What is it? 
+- What does it do?
+- Why is needed? 
+- What would be an alternative?
+- When using OPENRNDR, how much do I need to know about Gradle?
+
 # Kotlin basics
 
 - var / val
