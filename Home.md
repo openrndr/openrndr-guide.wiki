@@ -7,6 +7,7 @@ These are the plans for improving the guide
 - Why is it needed? 
 - Are there alternatives?
 - When using OPENRNDR, how much do I need to know about Gradle?
+- What's the difference between compiling and building?
 
 # Kotlin basics
 
