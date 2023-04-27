@@ -1,5 +1,32 @@
 These are the plans for improving the guide
 
+# New table of contents
+ - What is OPENRNDR?
+   - Set up your first program
+ - Kotlin language and tools
+   - Kotlin language intro
+   - Gradle
+ - Program basics
+ - Drawing
+   - Circles, rectangles, lines
+   - Images
+   - Text
+   - Shapes, contours
+   - Performance considerations
+   - Shade style
+   - Clipping
+   - ColorBuffers, Cubemaps, Array textures, Volume textures
+   - Render targets
+   - Async image loading
+   - Concurrency and multi threading
+ - Interaction
+   - Events
+   - Mouse and Keyboard
+   - Clipboard
+   - File Drops
+
+   
+
 # Gradle
 
 - What is it? 
