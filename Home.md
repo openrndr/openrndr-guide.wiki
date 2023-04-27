@@ -2,6 +2,7 @@ These are the plans for improving the guide
 
 # New table of contents
  - What is OPENRNDR?
+   - ~Should I use OPENRNDR?~
    - Set up your first program
  - Kotlin language and tools
    - Kotlin language intro
@@ -15,17 +16,44 @@ These are the plans for improving the guide
    - Performance considerations
    - Shade style
    - Clipping
+   - Video
    - ColorBuffers, Cubemaps, Array textures, Volume textures
+     - Integer color buffers
    - Render targets
    - Async image loading
    - Concurrency and multi threading
+   - Compute shaders
+   - Low-level drawing
  - Interaction
    - Events
    - Mouse and Keyboard
    - Clipboard
    - File Drops
+   - ~User interfaces~
+ - Extensions
+   - Built-in extensions
+     - Screenshots
+     - ScreenRecorder
+   - Writing extensions
+ - Debugging
+   - Debugging strategies
+   - Logging
+   - Debugging GPU 
+ - ORX
+   - List of ORX modules
+ - Examples and use cases
+   - Live coding
+   - Become a hyper productive designer through iterative workflows
+   - Interactive poster generator 
+   - Visual synthesizer using midi controllers
+   - Plotter art (using CompositionDrawer)
+   - Video creation
+   - Data visualization using CSV
+   - Visualize news headlines using HTML scraping
+ - Best practices
+   - Reusing code
+   - Composing programs with multiple components
 
-   
 
 # Gradle
 
