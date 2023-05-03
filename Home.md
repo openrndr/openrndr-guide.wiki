@@ -6,7 +6,7 @@ These are the plans for improving the guide
    - Set up your first program
  - Kotlin language and tools
    - Kotlin language intro
-   - Gradle
+   - [Gradle](https://guide.openrndr.org/kotlinLanguageAndTools/gradle.html)
  - Program basics
  - Drawing
    - Circles, rectangles, lines
