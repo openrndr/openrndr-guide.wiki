@@ -2,33 +2,34 @@ These are the plans for improving the guide
 
 # New table of contents
  - What is OPENRNDR?
-   - ~Should I use OPENRNDR?~
-   - Set up your first program
+   - [x] ~Should I use OPENRNDR?~
+   - [x] Set up your first program
  - Kotlin language and tools
    - Kotlin language intro
-   - [Gradle](https://guide.openrndr.org/kotlinLanguageAndTools/gradle.html)
- - Program basics
+   - [x] [Gradle](https://guide.openrndr.org/kotlinLanguageAndTools/gradle.html)
+ - [x] Program basics
  - Drawing
-   - Circles, rectangles, lines
-   - Images
-   - Text
-   - Shapes, contours
+   - [x] Circles, rectangles, lines
+   - [x] Images
+   - [x] Text
+   - [x] Shapes and contours (prev. Complex shapes)
    - Performance considerations
    - Shade style
-   - Clipping
-   - Video
-   - ColorBuffers, Cubemaps, Array textures, Volume textures
+   - [x] Clipping
+   - Video (move from Videos)
+   - [x] ColorBuffers
+     - Cubemaps, Array textures, Volume textures
      - Integer color buffers
-   - Render targets
-   - Async image loading
-   - Concurrency and multi threading
+   - [x] Render targets
+   - [x] Async image loading
+   - [x] Concurrency and multi threading
    - Compute shaders
-   - Low-level drawing
+   - Low-level drawing (move from advanced topics)
  - Interaction
    - Events
-   - Mouse and Keyboard
-   - Clipboard
-   - File Drops
+   - [x] Mouse and Keyboard
+   - [x] Clipboard
+   - [x] File Drops
    - ~User interfaces~
  - Extensions
    - Built-in extensions
@@ -39,7 +40,7 @@ These are the plans for improving the guide
    - Debugging strategies
    - Logging
    - Debugging GPU 
- - ORX
+ - [x] ORX
    - List of ORX modules
  - Examples and use cases
    - Live coding
@@ -54,15 +55,6 @@ These are the plans for improving the guide
    - Reusing code
    - Composing programs with multiple components
 
-
-# Gradle
-
-- What is it? 
-- What does it do?
-- Why is it needed? 
-- Are there alternatives?
-- When using OPENRNDR, how much do I need to know about Gradle?
-- What's the difference between compiling and building?
 
 # Kotlin basics
 
