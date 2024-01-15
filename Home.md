@@ -36,7 +36,7 @@ These are the plans for improving the guide
      - Screenshots
      - ScreenRecorder
    - Writing extensions
- - Debugging
+ - [x] Debugging
    - Debugging strategies
    - Logging
    - Debugging GPU 
