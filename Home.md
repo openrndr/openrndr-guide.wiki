@@ -26,7 +26,7 @@ These are the plans for improving the guide
    - Compute shaders
    - Low-level drawing (move from advanced topics)
  - Interaction
-   - Events
+   - [x] Events
    - [x] Mouse and Keyboard
    - [x] Clipboard
    - [x] File Drops
