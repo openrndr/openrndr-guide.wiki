@@ -43,11 +43,11 @@ These are the plans for improving the guide
  - [x] ORX
    - List of ORX modules
  - Examples and use cases
-   - Live coding
+   - [x] Live coding
    - Become a hyper productive designer through iterative workflows
    - Interactive poster generator 
    - Visual synthesizer using midi controllers
-   - Plotter art (using CompositionDrawer)
+   - Plotter art (using CompositionDrawer) - Started
    - Video creation
    - Data visualization using CSV
    - Visualize news headlines using HTML scraping
