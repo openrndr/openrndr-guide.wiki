@@ -31,11 +31,11 @@ These are the plans for improving the guide
    - [x] Clipboard
    - [x] File Drops
    - ~User interfaces~
- - Extensions
-   - Built-in extensions
-     - Screenshots
-     - ScreenRecorder
-   - Writing extensions
+ - [x] Extensions
+   - [x] Built-in extensions
+     - [x] Screenshots
+     - [x] ScreenRecorder
+   - [x] Writing extensions
  - [x] Debugging
    - Debugging strategies
    - Logging
