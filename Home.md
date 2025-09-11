@@ -5,7 +5,7 @@ These are the plans for improving the guide
    - [x] ~Should I use OPENRNDR?~
    - [x] Set up your first program
  - Kotlin language and tools
-   - Kotlin language intro
+   - [x] Kotlin language intro
    - [x] [Gradle](https://guide.openrndr.org/kotlinLanguageAndTools/gradle.html)
  - [x] Program basics
  - Drawing
@@ -85,3 +85,18 @@ There is some duplication between the orx sections of the guide and the orx read
 # Missing / incomplete topics
 
 - Compute shaders: mention SSBO: https://github.com/openrndr/openrndr/blob/master/openrndr-demos/src/main/kotlin/DemoSSBO01.kt
+
+# Add new 0.4.5 features
+
+- [Contour adjuster](https://openrndr.discourse.group/t/modifying-contours-with-contouradjuster/645)
+- ComputeStyle. Look at [demos](https://github.com/openrndr/orx/pull/354) in orx.
+- kotlinx.serialization. See https://openrndr.discourse.group/t/using-kotlinx-serialization-instead-of-gson/725
+- 3D mesh generators and 3D section in general is quite incomplete, no screenshots.
+- sound playback (minim)
+- fft
+- orx-axidraw, https://openrndr.discourse.group/t/openrndr-pen-plotting-tricks-axidraw-etc/208/15
+- fcurve
+- screenshot resolution
+- processing shape generator
+- gradients
+- 3D hobby
